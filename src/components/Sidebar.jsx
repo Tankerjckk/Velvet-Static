@@ -123,27 +123,6 @@ export default function Sidebar() {
         </nav>
 
         <div className="mt-auto mb-10 flex w-full flex-col items-center gap-4">
-          <a
-            href="#"
-            className="grid h-9 w-9 place-items-center rounded-full border border-white/10 text-white/40 transition hover:border-[#1DB954] hover:text-[#1DB954]"
-          >
-            <FaSpotify size={14} />
-          </a>
-
-          <a
-            href="#"
-            className="grid h-9 w-9 place-items-center rounded-full border border-white/10 text-white/40 transition hover:border-purple-500 hover:text-purple-300"
-          >
-            <FaInstagram size={14} />
-          </a>
-
-          <a
-            href="#"
-            className="grid h-9 w-9 place-items-center rounded-full border border-white/10 text-white/40 transition hover:border-blue-500 hover:text-blue-400"
-          >
-            <FaFacebookF size={12} />
-          </a>
-
           <span className="mt-4 text-center text-[8px] uppercase tracking-[0.25em] text-white/20">
             © Velvet Static
           </span>
